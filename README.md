@@ -123,8 +123,8 @@ app/src/main/java/com/luna/cycletracker/
 
 If Luna has been helpful and you'd like to support ongoing development, optional donations are welcome:
 
-- **PayPal**: `<PAYPAL_LINK_OR_HANDLE>`
-- **USDT**: `<USDT_WALLET_ADDRESS>` *(Network: `<USDT_NETWORK>`)*
+- **PayPal**: [paypal.me/eihab01](https://paypal.me/eihab01)
+- **USDT**: `TUFCgugSPdZpVgF3ZsdVDkWDZby9e5YPBD` *(Network: Tron (TRC20))*
 
 *(No pressure at all — sharing the project or reporting bugs helps just as much!)*
 
