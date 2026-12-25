@@ -4,6 +4,12 @@
 
 Built with **Kotlin**, **Jetpack Compose**, and **Material 3** in a calm, soft, papery aesthetic (*Cotton Paper* light mode and *Night Journal* dark mode).
 
+> [!NOTE]
+> **Status: Testing (Google Calendar Sync Not Yet Public)**
+> The **Google Calendar sync** and **Partner View-Only Sharing** features are currently in **private testing** — Google OAuth sign-in on the pre-built APK is limited to developer-approved test users and is not yet open to the general public.
+>
+> **Luna still works 100% locally without signing in:** you can log periods, add historical data, view predictions & cycle phases, browse the calendar, switch between Light/Dark modes, and receive OTA updates completely offline/locally. If you'd like Google Calendar sync right now, you can build the app with your own Google Cloud OAuth Client ID using [SETUP.md](SETUP.md).
+
 ## Screenshots
 
 | Today (Cotton Paper) | Today (Night Journal) | Calendar (Cotton Paper) | Forecast (Night Journal) |
