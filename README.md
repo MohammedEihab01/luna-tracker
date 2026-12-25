@@ -4,6 +4,12 @@
 
 Built with **Kotlin**, **Jetpack Compose**, and **Material 3** in a calm, soft, papery aesthetic (*Cotton Paper* light mode and *Night Journal* dark mode).
 
+## Screenshots
+
+| Today (Cotton Paper) | Today (Night Journal) | Calendar (Cotton Paper) | Forecast (Night Journal) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/today-light.png" width="210" alt="Today screen in Cotton Paper light mode" /> | <img src="docs/screenshots/today-dark.png" width="210" alt="Today screen in Night Journal dark mode" /> | <img src="docs/screenshots/calendar-light.png" width="210" alt="Calendar & History in Cotton Paper light mode" /> | <img src="docs/screenshots/calendar-dark.png" width="210" alt="Forecast calendar in Night Journal dark mode" /> |
+
 ---
 
 ## Why Luna Is Different from Mainstream Period Trackers
